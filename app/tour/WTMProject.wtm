@@ -1,0 +1,748 @@
+{
+  "title": "WAC-360",
+  "panoramas": [
+    {
+      "panofile": "01WACENTRANCE.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "fZi2jw8Ecz",
+          "title": "goInside",
+          "position": "-383.7611624257262,-109.9993292545257,-6.627215482518536",
+          "actions": [
+            {
+              "type": 0,
+              "target": "02WACLOBBY.jpg"
+            },
+            {
+              "type": 0,
+              "target": "02WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "YbygC5MF5Q",
+          "title": "backward",
+          "position": "-10.442583533608213,-71.06421219068294,392.6736774497884",
+          "actions": [
+            {
+              "type": 0,
+              "target": "20WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "02WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "tzVQxVaSPq",
+          "title": "goInside",
+          "position": "-321.66973686856727,-30.316097239550572,235.56988868588923",
+          "actions": [
+            {
+              "type": 0,
+              "target": "03WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "iUcUxiBCBY",
+          "title": "goOutside",
+          "position": "99.58832220534364,-59.92084200392896,-381.92952251889596",
+          "actions": [
+            {
+              "type": 0,
+              "target": "01WACENTRANCE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "03WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "q2z7nk40Ui",
+          "title": "goInside",
+          "position": "189.89217057753694,-23.955223330826627,-350.3260088876531",
+          "actions": [
+            {
+              "type": 0,
+              "target": "04WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "WnFcXR4LHl",
+          "title": "goBack",
+          "position": "-126.0571136416603,-31.063431559784163,378.1338290998576",
+          "actions": [
+            {
+              "type": 0,
+              "target": "02WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "04WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "Y0EoX5S0tW",
+          "title": "goInside",
+          "position": "359.8224668568972,-65.107953850237,-161.64615089055326",
+          "actions": [
+            {
+              "type": 0,
+              "target": "05WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "DAAIPIpUKZ",
+          "title": "goBack",
+          "position": "-337.5620428058374,-68.63138511818292,202.16571806191126",
+          "actions": [
+            {
+              "type": 0,
+              "target": "03WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "05WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "vCbKomuT7k",
+          "title": "toConsultation",
+          "position": "202.94287986764124,-66.46839519465159,337.5802884356964",
+          "actions": [
+            {
+              "type": 0,
+              "target": "06WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "MkRcFIlF5D",
+          "title": "toLobby",
+          "position": "-393.7108834992853,-32.492464855238424,58.0669765930795",
+          "actions": [
+            {
+              "type": 0,
+              "target": "04WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "XUz7NmeaqB",
+          "title": "goInside",
+          "position": "352.3412576274959,-43.359498976367206,-182.07085861097735",
+          "actions": [
+            {
+              "type": 0,
+              "target": "12WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "06WACROOMS.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "ut7ifwOmxi",
+          "title": "goInside",
+          "position": "134.73630229753908,-24.46883165793782,-374.9438404360243",
+          "actions": [
+            {
+              "type": 0,
+              "target": "07WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "93lZCBhcbt",
+          "title": "backToLobby",
+          "position": "-347.3433995967559,-22.5776227379581,195.97704300731965",
+          "actions": [
+            {
+              "type": 0,
+              "target": "05WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "07WACROOMS.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "oCw4yJpjd0",
+          "title": "goInsideRoom3",
+          "position": "391.8132078472712,-72.76324287033778,-19.664839008563224",
+          "actions": [
+            {
+              "type": 0,
+              "target": "08WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "Xged4Wgatz",
+          "title": "goBack",
+          "position": "-392.78979962455975,-65.03048640666967,32.04516275048286",
+          "actions": [
+            {
+              "type": 0,
+              "target": "06WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "1ZVTMpZMf6",
+          "title": "goInsideRoom1",
+          "position": "-118.26024595190349,-49.63014744792985,378.2163892628665",
+          "actions": [
+            {
+              "type": 0,
+              "target": "11WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "sGfC1BmxrU",
+          "title": "goInsideRoom2",
+          "position": "200.01417014537788,-76.32216953214542,337.12360098835893",
+          "actions": [
+            {
+              "type": 0,
+              "target": "10WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "08WACROOMS.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "9x7BHikqum",
+          "title": "goInside",
+          "position": "362.3826147906676,-64.08177549673184,155.8403027081371",
+          "actions": [
+            {
+              "type": 0,
+              "target": "09WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "zjIehbREny",
+          "title": "goBack",
+          "position": "-391.1329076105396,-18.705713661524907,-78.45345419308735",
+          "actions": [
+            {
+              "type": 0,
+              "target": "07WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "09WACROOMS.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "geEQ4GJHQL",
+          "title": "goBack",
+          "position": "-398.2508269084689,-20.278294242970208,14.460457264821299",
+          "actions": [
+            {
+              "type": 0,
+              "target": "08WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "10WACROOMS.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "gwGNsvXwek",
+          "title": "goBack",
+          "position": "-388.31160497993216,-27.6488971959682,-89.55878816986728",
+          "actions": [
+            {
+              "type": 0,
+              "target": "07WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "11WACROOMS.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "NVlVbcQL1U",
+          "title": "goBack",
+          "position": "-300.91670166003496,-24.915284976497514,-261.3779004243436",
+          "actions": [
+            {
+              "type": 0,
+              "target": "07WACROOMS.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "12WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "Of6OPn2IgO",
+          "title": "goBack",
+          "position": "-387.56565438401907,-42.02842126424791,86.86143246820467",
+          "actions": [
+            {
+              "type": 0,
+              "target": "05WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "HO0wZCPyUK",
+          "title": "goInside",
+          "position": "-59.53185770233399,-14.660830628186734,-394.20596834922765",
+          "actions": [
+            {
+              "type": 0,
+              "target": "13WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "FpMjjoPTzL",
+          "title": "toLaboratory",
+          "position": "389.5996362466342,-50.49108764699386,70.13537130609187",
+          "actions": [
+            {
+              "type": 0,
+              "target": "19WACLABORATORY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "13WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "tcfJgnuLOF",
+          "title": "goBack",
+          "position": "-395.08730608630833,-15.317002117390604,53.930947892929666",
+          "actions": [
+            {
+              "type": 0,
+              "target": "12WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "l7v5JjtvM5",
+          "title": "goInside",
+          "position": "391.280048605156,-37.865908225211925,-69.16388728906682",
+          "actions": [
+            {
+              "type": 0,
+              "target": "14WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "14WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "EJakSgSkfX",
+          "title": "goBack",
+          "position": "-395.3156697062239,-47.81437626712309,24.770053102042674",
+          "actions": [
+            {
+              "type": 0,
+              "target": "13WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "LfAdrOeEpR",
+          "title": "goInside",
+          "position": "395.6626733187378,-48.193749113584445,-17.270901159468046",
+          "actions": [
+            {
+              "type": 0,
+              "target": "15WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "Hugvi6mIDb",
+          "title": "toSurgery",
+          "position": "89.8764358405754,-23.881522233946804,-388.3520978701567",
+          "actions": [
+            {
+              "type": 0,
+              "target": "18WACSURGERY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "15WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "1SF6kqqQgY",
+          "title": "toConfinement",
+          "position": "391.5938426838923,-58.31847189253186,51.93337795182024",
+          "actions": [
+            {
+              "type": 0,
+              "target": "16WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "Q75alLUK3O",
+          "title": "goBack",
+          "position": "-25.91720158040001,-37.588625654668974,396.4961026450457",
+          "actions": [
+            {
+              "type": 0,
+              "target": "14WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "16WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "Iyu7In4NoP",
+          "title": "goBack",
+          "position": "-336.5291347151685,-52.52933703853186,208.0375481201179",
+          "actions": [
+            {
+              "type": 0,
+              "target": "15WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "szoS4OlaZW",
+          "title": "goInside",
+          "position": "347.61736022831434,-41.54356984068953,-191.94388912823825",
+          "actions": [
+            {
+              "type": 0,
+              "target": "17WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "17WACLOBBY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "8Z7S6DziQA",
+          "title": "goBack",
+          "position": "-0.2830671068832113,-48.50120633074714,396.64554067879953",
+          "actions": [
+            {
+              "type": 0,
+              "target": "16WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "18WACSURGERY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "PsCrQTFTEH",
+          "title": "goBack",
+          "position": "-260.9785232800807,-34.72766259914415,300.43145599840227",
+          "actions": [
+            {
+              "type": 0,
+              "target": "14WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "19WACLABORATORY.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "fnLeKbWMnA",
+          "title": "goBack",
+          "position": "-373.91121285130197,-59.90692686946142,-127.48006725268256",
+          "actions": [
+            {
+              "type": 0,
+              "target": "12WACLOBBY.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "20WACOUTSIDE.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "Pu6prhZk8c",
+          "title": "forward",
+          "position": "-284.0923149983057,-13.243126806847892,-279.787064666646",
+          "actions": [
+            {
+              "type": 0,
+              "target": "01WACENTRANCE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "YEjMWIUc5g",
+          "title": "backward",
+          "position": "96.86571409828626,-47.03818276835453,384.1876161703871",
+          "actions": [
+            {
+              "type": 0,
+              "target": "21WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "21WACOUTSIDE.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "xbE2Ap1xTh",
+          "title": "forward",
+          "position": "212.96504269889857,-13.09093681941049,-337.1348105584372",
+          "actions": [
+            {
+              "type": 0,
+              "target": "20WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "oHnHcjdWwD",
+          "title": "backward",
+          "position": "-180.83272318684868,-56.44374146626444,351.2645196146692",
+          "actions": [
+            {
+              "type": 0,
+              "target": "22WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "22WACOUTSIDE.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "RC3RRSrgq5",
+          "title": "forward",
+          "position": "-84.8289398975584,-27.00866407472491,-389.65248650612824",
+          "actions": [
+            {
+              "type": 0,
+              "target": "21WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "vmvHQO2AJp",
+          "title": "backward",
+          "position": "205.69457218093842,-89.57156538690032,-330.27601025469244",
+          "actions": [
+            {
+              "type": 0,
+              "target": "23WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "23WACOUTSIDE.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "0oG1RByn1D",
+          "title": "forward",
+          "position": "-214.05914089102606,-39.89321720010263,334.378726984143",
+          "actions": [
+            {
+              "type": 0,
+              "target": "22WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "ax92p7sFGA",
+          "title": "backward",
+          "position": "162.74104271213508,-66.25880319585936,-358.97956143010936",
+          "actions": [
+            {
+              "type": 0,
+              "target": "24WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "24WACOUTSIDE.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "vdGlDU0dsi",
+          "title": "forward",
+          "position": "134.22572588044514,-16.010792933527636,375.4731062220123",
+          "actions": [
+            {
+              "type": 0,
+              "target": "23WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "hfNuZiME3Z",
+          "title": "backward",
+          "position": "-169.2420924913405,-73.38728005282309,-353.95513917100055",
+          "actions": [
+            {
+              "type": 0,
+              "target": "25WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "25WACOUTSIDE.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "CYxWUucLh3",
+          "title": "forward",
+          "position": "207.4807096140848,8.190570592453202,-340.98592460474975",
+          "actions": [
+            {
+              "type": 0,
+              "target": "24WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        },
+        {
+          "hotspotid": "PVni358V19",
+          "title": "backward",
+          "position": "155.23981677735253,-46.940493235113216,364.83055913763053",
+          "actions": [
+            {
+              "type": 0,
+              "target": "26WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    },
+    {
+      "panofile": "26WACOUTSIDE.jpg",
+      "hotspots": [
+        {
+          "hotspotid": "fD49lSbyi5",
+          "title": "forward",
+          "position": "-20.248663265169718,-34.017299429105506,397.2329240013476",
+          "actions": [
+            {
+              "type": 0,
+              "target": "25WACOUTSIDE.jpg"
+            }
+          ],
+          "icon": "default.png"
+        }
+      ]
+    }
+  ],
+  "threedeescenes": [],
+  "settings": {
+    "loadingtext": "Loading...",
+    "firstpanorama": "01WACENTRANCE.jpg",
+    "description": "3Sixty Virtual Tour for Whitestone Animal Clinic",
+    "controls": 0,
+    "panolistmenu": 0
+  },
+  "tourmap": ""
+}
